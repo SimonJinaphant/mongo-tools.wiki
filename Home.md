@@ -41,10 +41,25 @@ Visit the [Azure Portal](https://ms.portal.azure.com) and navigate to your Azure
 From the inner left navigation panel select `Connection String` and copy down the information listed under `Host`, `Port`, `Username`, and `Primary Password`.
 
 Going forward, the following credentials will be used in the examples.
-- **Host** : `my-cosmosdb-acc.documents.azure.com`
-- **Port** : `10255`
-- **Username** : `my-cosmosdb-acc`
-- **Password** : `1aBcdEF2DhGKLoukjRWP0o6mZYOXTjhfQLJXla8PXBXH1Ca2oGIIlWHEi14nnn0OCTuinpmHyQum4UUPsiXId1==`
+
+**Host**
+```
+cosmonauts.documents.azure.com
+```
+**Port**
+```
+10255
+```
+
+**Username**
+```
+cosmonauts
+```
+
+**Password** 
+```
+1aBcdEF2DhGKLoukjRWP0o6mZYOXTjhfQLJXla8PXBXH1Ca2oGIIlWHEi14nnn0OCTuinpmHyQum4UUPsiXId1==
+```
 
 ## Running the modified tools
 ---
