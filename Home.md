@@ -17,13 +17,15 @@ Azure Cosmos DB has a storage limit of 10 GB for data imports without a `Shard K
 
 - Any JSON/BSON file size larger than 5 Gigabytes will not be permitted unless you specify a `Shard Key`. You cannot supress this warning.
 
-For more information about choosing a `Shard Key` visit the [Mongo DB documentation](https://docs.mongodb.com/manual/sharding/#shard-keys)
+For more information about choosing a `Shard Key` visit: 
+- [Cosmos DB Documentation on Partitioning](https://docs.microsoft.com/en-us/azure/cosmos-db/partition-data)
+- [Mongo DB documentation on Shard Keys](https://docs.mongodb.com/manual/sharding/#shard-keys)
 
 ## Obtaining the modified tools
 ---
 To obtain the modified mongo-tools you can either download the binaries here:
 
-- **Windows** : Download the `.exe` and the two `.dll` from the [Release page](https://github.com/SimonJinaphant/mongo-tools/releases) [Need to find a way to package the .dll with the .exe]
+- **Windows** : Download the `.exe` and the two `.dll`. [Need to find a way to package the .dll with the .exe]
  
 
 Alternatively you can clone the repository and build the modified tools yourself:
@@ -37,6 +39,12 @@ Alternatively you can clone the repository and build the modified tools yourself
 Visit the [Azure Portal](https://ms.portal.azure.com) and navigate to your Azure Cosmos DB account. 
 
 From the inner left navigation panel select `Connection String` and copy down the information listed under `Host`, `Port`, `Username`, and `Primary Password`.
+
+Going forward, the following credentials will be used in the examples.
+- **Host** : `my-cosmosdb-acc.documents.azure.com`
+- **Port** : `10255`
+- **Username** : `my-cosmosdb-acc`
+- **Password** : `1aBcdEF2DhGKLoukjRWP0o6mZYOXTjhfQLJXla8PXBXH1Ca2oGIIlWHEi14nnn0OCTuinpmHyQum4UUPsiXId1==`
 
 ## Running the modified tools
 ---
