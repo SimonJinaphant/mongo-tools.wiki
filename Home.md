@@ -15,7 +15,7 @@ Azure Cosmos DB has a storage limit of 10 GB for data imports without a `Shard K
 
 - Any JSON/BSON file size larger than 2 Gigabytes will invoke a warning telling you to re-run the tool by specifying a `Shard Key`; this warning can be supressed with the `--ignoreSizeWarning` flag
 
-- Any JSON/BSON file size larger than 5 Gigabytes will not be permitted unless you specify a `Shard Key`. You cannot supress this warning.
+- Any JSON/BSON file size larger than 4 Gigabytes will not be permitted unless you specify a `Shard Key`. You cannot suppress this warning.
 
 For more information about choosing a `Shard Key` visit: 
 - [Cosmos DB Documentation on Partitioning](https://docs.microsoft.com/en-us/azure/cosmos-db/partition-data)
@@ -99,8 +99,12 @@ Allow the tools to print out extra information useful for debugging with the `-v
 
 Use the `--drop` flag to drop an existing collection beforehand. You will need to run this flag if a database or collection with the same name already exist in your Cosmos DB account.
 
+To disable Indexing for faster write speeds (of around 3x) at the trade off of slower queries until you re-enable indexing, use `--dropIndex` flag. You can re-enable indexing manually through the Azure Portal
+
 To disable automatic scaling of `Insertion Workers` use `--disableWorkerScaling` flag.
 
 To specify an amount of `Insertion Workers` to start off with use: 
 - `--numInsertionWorkersPerCollection <int>` for mongorestore
 - `--numInsertionWorkers <int>` for mongoimport
+
+If you want to disable all Cosmos DB features and run the tool normally, specify the `--RunStockTool` flag
